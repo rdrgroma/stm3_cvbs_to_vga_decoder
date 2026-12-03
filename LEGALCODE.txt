@@ -1,0 +1,42 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0)
+
+========================================================================
+Aviso: Este arquivo resume e referencia a licença oficial adotada por
+este projeto. O texto jurídico integral oficial (Legal Code) está
+publicado pela Creative Commons em:
+
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+
+(Você pode substituir este arquivo pelo download direto do texto
+jurídico completo oficial de `legalcode.txt` caso deseje manter a cópia
+integral offline no repositório.)
+========================================================================
+
+Resumo dos Termos da Licença CC BY-NC-SA 4.0 International:
+
+Você tem o direito de:
+- Compartilhar — copiar e redistribuir o material em qualquer suporte ou
+  formato.
+- Adaptar — remixar, transformar e criar a partir do material.
+
+Sob os seguintes termos:
+- Atribuição (BY) — Você deve dar o crédito apropriado, prover um link
+  para a licença e indicar se mudanças foram feitas. Você deve fazê-lo
+  em qualquer circunstância razoável, mas de nenhuma maneira que sugira
+  que o licenciante apoia você ou o seu uso.
+- NãoComercial (NC) — Você não pode usar o material para fins
+  comerciais.
+- CompartilhaIgual (SA) — Se você remixar, transformar ou criar a partir
+  do material, tem de distribuir as suas contribuições sob a mesma
+  licença que o original.
+- Sem restrições adicionais — Você não pode aplicar termos jurídicos ou
+  medidas de caráter tecnológico que restrinjam legalmente outros de
+  fazerem algo que a licença permita.
+
+Exceção para componentes de terceiros:
+Os arquivos dentro do diretório `Drivers/` (STM32CubeH7 HAL Drivers da
+STMicroelectronics e ARM CMSIS) permanecem regidos exclusivamente pelas
+suas respectivas licenças originais, presentes nos arquivos `LICENSE.txt`
+dentro de `Drivers/`.
